@@ -13,11 +13,12 @@
   <a href="mailto:khadearjun@gmail.com">Email</a>
 </p>
 
-## Hi, I’m Arjun 👋
-
-I’m a full-stack developer specializing in **Angular, Java, Spring Boot and microservices**. I build software for healthcare teams. My work ranges from clinical forms that adapt as staff enter data to mobile apps that save a visit even when the network drops.
-
-Outside work, I build Spring Boot microservices, share what I learn on [CDAC Engineer](https://www.cdacengineer.in/upskill), and maintain an Angular library for swipe gestures.
+### Hi, I'm Arjun Khade 👋
+Full Stack Developer from Pune with nearly 4 years of experience building enterprise healthcare applications.  
+💻 I work with Angular, TypeScript, RxJS and NgRx on the frontend, and Java, Spring Boot and Microservices on the backend.  
+🚀 Recently built an AI-powered fitness platform using Spring Cloud, Kafka, Keycloak, Gemini API and React.  
+⚙️ I enjoy creating reusable components, designing REST APIs and improving application performance.  
+📫 Reach me at khadearjun@gmail.com | [Portfolio](https://www.cdacengineer.in) | [LinkedIn](https://linkedin.com/in/arjun-khade-ba825017b)
 
 ## Open source · ngx-swipe-action
 
