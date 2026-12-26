@@ -1,46 +1,84 @@
 <p align="center">
-  <a href="https://modern-portfolio-eight-tawny.vercel.app/"><img src="./assets/stack.svg" width="100%" alt="Arjun Khade · Full Stack Developer · Angular, Java and Spring Boot"></a>
+  <a href="https://www.cdacengineer.in/"><img src="./assets/stack.svg" width="100%" alt="Arjun Khade · Full Stack Developer · Angular, Java and Spring Boot"></a>
 </p>
 
 <p align="center">
   <strong>Pune, India</strong> &nbsp; · &nbsp; 4 years of experience &nbsp; · &nbsp; Open to full-stack and frontend roles
 </p>
 <p align="center">
-  <a href="https://modern-portfolio-eight-tawny.vercel.app/"><strong>View portfolio ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/arjun-khade-ba825017b/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:khadearjun@gmail.com">Email me</a> &nbsp; / &nbsp;
-  <a href="https://github.com/ArjunKhade?tab=repositories">Repositories</a>
+  <a href="https://www.cdacengineer.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.cdacengineer.in/upskill">Learning hub</a> &nbsp; · &nbsp;
+  <a href="https://www.cdacengineer.in/resume-builder">Résumé builder</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/arjun-khade-ba825017b/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:khadearjun@gmail.com">Email</a>
 </p>
 
 ## Hi, I’m Arjun 👋
 
-I build healthcare software for people who need to get work done on a busy clinic screen or a phone with no signal. At **Aloha Technology**, I’ve worked across the stack, from Angular forms and offline sync to Spring Boot APIs and SQL queries.
+I build **Angular interfaces and Java services** for healthcare teams. My work ranges from clinical forms that adapt as staff enter data to mobile apps that save a visit even when the network drops.
 
-One problem I love solving is figuring out why a screen feels slow. Sometimes the fix is a smaller JavaScript bundle. Sometimes it’s a request the browser never needed to send.
+Outside work, I build Spring Boot microservices, share what I learn on [CDAC Engineer](https://www.cdacengineer.in/upskill), and maintain an Angular library for swipe gestures.
 
-## What changed in production
+## Open source · ngx-swipe-action
 
-| Result | How I got there |
+[**Try the interactive demo**](https://ngx-swipe-action.vercel.app/) · [View on npm](https://www.npmjs.com/package/ngx-swipe-action)
+
+I built this library so Angular developers can add swipe-to-reveal and swipe-to-delete actions without writing separate touch and mouse handlers. Use `<ngx-swipe-card>` for a ready-made card or `[ngxSwipe]` on an existing element. It supports both swipe directions, configurable thresholds and undo.
+
+```sh
+npm install ngx-swipe-action
+```
+
+## Skills & tools
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,react,redux,rxjs,tailwind,sass,html,css,materialui&perline=12&theme=dark" alt="Angular, TypeScript, JavaScript, React, Redux, RxJS, Tailwind CSS, Sass, HTML, CSS and Material UI">
+
+**Backend & messaging**
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,rabbitmq,nodejs,express&perline=12&theme=dark" alt="Java, Spring, Hibernate, Kafka, RabbitMQ, Node.js and Express">
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=12&theme=dark" alt="PostgreSQL, MySQL and MongoDB">
+
+**Cloud, DevOps & tools**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,jenkins,git,github,bitbucket,postman,jest,vite,vercel,vscode,linux&perline=14&theme=dark" alt="Docker, Kubernetes, AWS, Google Cloud, Jenkins, Git, GitHub, Bitbucket, Postman, Jest, Vite, Vercel, VS Code and Linux">
+
+</div>
+
+## Professional experience
+
+**Aloha Technology Pvt. Ltd. · Pune**  
+Junior Software Developer (2023–2024) → Software Developer (2024–present)
+
+**Electronic health records** · I built clinical forms, assessments and reporting workflows with Angular Reactive Forms, Spring Boot REST APIs and Spring Data JPA. I helped migrate the application from **Angular 13 to 21**, introducing standalone components, Signals, built-in control flow and zoneless change detection.
+
+**Electronic visit verification** · I built an offline-first PWA that records staff details, timestamps and location during field visits. Service workers cache the app, IndexedDB keeps pending visits on the device, and background sync sends them when connectivity returns.
+
+| Production result | What I changed |
 | --- | --- |
-| **35–45% smaller initial bundles** | Split code by route, lazy-loaded features and optimized SVG and WebP assets. |
-| **40% fewer redundant API calls** | Cached shared responses with RxJS and debounced repeated input. |
-| **50+ reusable UI components** | Built shared form controls and validators that helped the team deliver features 25% faster. |
+| **35–45% smaller initial bundles** and **40% shorter page loads** | Split code by route, deferred feature loading, optimized images and reduced unnecessary rendering. |
+| **40% fewer redundant API calls** and **30% fewer response-handling errors** | Shared cached responses, debounced repeated inputs and centralized HTTP handling. |
+| **35% fewer production issues** | Traced defects across browser, API and database layers using profiling and root-cause analysis. |
+| **25% improvement in development efficiency** | Built 50+ reusable UI components and shared validation logic across forms. |
 
-## Selected work
+## Projects
 
-### 01 &nbsp; Healthcare records &nbsp; · &nbsp; Angular + Spring Boot
+### [FinEase](https://github.com/ArjunKhade/finease-banking-made-easy) · Digital banking
 
-Clinical teams use the same patient data across assessments, medication records and attendance reports. I built reusable forms for these workflows and tuned the queries behind them. I also led the upgrade from **Angular 13 to 21**, moving to standalone components, Signals and built-in control flow.
+I built an Angular 22 dashboard that brings accounts, cards and loans together through Spring Cloud Gateway. Keycloak handles sign-in and role-based access. Redis limits requests, and RabbitMQ queues email and SMS notifications.
 
-### 02 &nbsp; Offline visit verification &nbsp; · &nbsp; Angular PWA
+### [AI fitness coach](https://github.com/ArjunKhade/fitness-microservice) · Event-driven recommendations
 
-Field staff need to record visits even when mobile coverage drops. I built an installable app that captures visit times and location offline, then syncs pending records when the connection returns.
+A workout can be saved without waiting for a recommendation. The activity service stores the workout in MongoDB and publishes a Kafka event. A separate Spring Boot service uses Gemini to generate training and nutrition suggestions.
 
-**Under the hood** &nbsp; Angular Service Worker · Workbox · IndexedDB · Background Sync
-
-### 03 &nbsp; AI fitness coach &nbsp; · &nbsp; Java microservices
-
-I built a fitness platform that saves a workout without waiting for AI feedback. The activity service publishes an event to Kafka, and a separate service asks Gemini for a recommendation.
+<details>
+<summary>See how a workout moves through the system</summary>
 
 ```mermaid
 flowchart TD
@@ -54,41 +92,47 @@ flowchart TD
     H --> I["Gemini API"]
 ```
 
-I used **Keycloak** for OAuth 2.0 with PKCE, **Eureka** for service discovery and **Spring Cloud Config** for configuration.
+</details>
 
-### 04 &nbsp; Open source &nbsp; · &nbsp; [ngx-swipe-action ↗](https://www.npmjs.com/package/ngx-swipe-action)
+### [EMS Portal](https://github.com/ArjunKhade/ems-portal) · Employee management
 
-I published an Angular package for adding swipe actions to touch interfaces. It’s a small example of how I turn a recurring UI interaction into a reusable component.
+I built employee search, sorting and server-side pagination with Angular Material, Signals and Spring Boot. Spring Security enforces role-based access. Jenkins builds and deploys the Docker containers, then runs Playwright tests.
 
-## Toolkit
+### [CDAC Engineer](https://www.cdacengineer.in/) · Portfolio, learning hub and résumé builder
 
-**Most days** &nbsp; Angular · TypeScript · RxJS · Java · Spring Boot · SQL
+I built my portfolio as an Angular 22 PWA. Its [résumé builder](https://www.cdacengineer.in/resume-builder) reads PDF and DOCX files in the browser, previews edits and exports a single-column PDF. The [learning hub](https://www.cdacengineer.in/upskill) covers Angular, JavaScript and data structures. [View source ↗](https://github.com/ArjunKhade/modern-portfolio)
+
+### More projects
+
+| Project | What I built | Explore |
+| --- | --- | --- |
+| **TargetTrack** | An Angular 22 dashboard using mock data to demonstrate route playback, geofences, Leaflet maps and ECharts visualizations. | [Demo](https://target-track-umber.vercel.app/) · [Code](https://github.com/ArjunKhade/target-track) |
+| **FreshCart** | A multi-vendor grocery store with Spring Boot APIs, MySQL persistence and role-based access. | [Code](https://github.com/ArjunKhade/CDAC-Project) |
+| **Online Food Ordering** | A React app for finding restaurants, filtering by rating and browsing menus, with a lazy-loaded grocery route. | [Demo](https://namaste-react-woad.vercel.app/) · [Code](https://github.com/ArjunKhade/Namaste-React) |
+| **Netflix GPT** | A React movie discovery app with AI-assisted search, Redux Toolkit and Firebase authentication. | [Demo](https://arjunkhade.github.io/netflix-gpt/) |
+| **Task Tracker** | An Angular 21 task manager with Signals, live filtering, priorities and form validation. | [Demo](https://arjunkhade.github.io/my-task/) |
+
+## Background
 
 <details>
-<summary><strong>More tools I work with</strong></summary>
+<summary><strong>Education</strong></summary>
 
-| Area | Technologies |
-| --- | --- |
-| Interfaces | Angular Material, Signals, NgRx, React, Redux Toolkit, Tailwind CSS, SCSS |
-| Services | Spring Cloud, Spring Security, Spring Data JPA, Hibernate, Kafka, Node.js |
-| Storage | PostgreSQL, MySQL, MongoDB, IndexedDB |
-| Testing and delivery | Playwright, Jest, Postman, Docker, Kubernetes, Jenkins, Git |
-| Cloud | AWS, Google Cloud, Vercel |
+| Year | Qualification | Institution |
+| --- | --- | --- |
+| 2022 | PG Diploma in Advanced Computing | CDAC ACTS, Pune |
+| 2019 | B.E. in Mechanical Engineering | Sanjivani College of Engineering, Kopargaon |
+| 2016 | Diploma in Mechanical Engineering | Government Polytechnic, Aurangabad |
+| 2013 | Secondary School Certificate | Z.P. High School, Manoor |
 
 </details>
 
 <details>
-<summary><strong>Education and certifications</strong></summary>
+<summary><strong>Courses and certifications</strong></summary>
 
-- **PG-DAC in Advanced Computing** · CDAC ACTS, Pune · 2022
-- **B.E. in Mechanical Engineering** · Savitribai Phule Pune University · 2019
-
-| Course or certification | Provider |
-| --- | --- |
-| Spring Boot Microservices | Udemy |
-| Java Full Stack Development | HackerBeen |
-| Angular (Intermediate) | HackerRank |
-| Namaste React and Namaste JavaScript | NamasteDev |
+- Spring Boot Microservices · Udemy
+- Java Full Stack Development · HackerBeen
+- Angular (Intermediate) · HackerRank
+- Namaste React and Namaste JavaScript · NamasteDev
 
 </details>
 
@@ -96,6 +140,6 @@ I published an Angular package for adding swipe actions to touch interfaces. It�
 
 ### Let’s connect
 
-Working on a complex Angular app, an offline workflow or a Java service? I’d love to hear about it.
+I’m interested in Angular and Java roles, especially teams working on healthcare software, offline apps or event-driven services.
 
-**[khadearjun@gmail.com](mailto:khadearjun@gmail.com)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/arjun-khade-ba825017b/) &nbsp; · &nbsp; [Portfolio](https://modern-portfolio-eight-tawny.vercel.app/)
+[Email me](mailto:khadearjun@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arjun-khade-ba825017b/) · [YouTube](https://www.youtube.com/@cdacengineer) · [Instagram](https://www.instagram.com/me_arjun_khade/) · [Portfolio](https://www.cdacengineer.in/)
