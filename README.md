@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://www.cdacengineer.in/"><img src="./assets/stack.svg" width="100%" alt="Arjun Khade · Full Stack Developer · Angular, Java and Spring Boot"></a>
+  <a href="https://www.cdacengineer.in/"><img src="./assets/stack.svg" width="100%" alt="Arjun Khade · Full Stack Developer · Angular, Java, Spring Boot and Microservices"></a>
 </p>
 
 <p align="center">
-  <strong>Pune, India</strong> &nbsp; · &nbsp; 4 years of experience &nbsp; · &nbsp; Open to full-stack and frontend roles
+  <strong>Pune, India</strong> &nbsp; · &nbsp; 4 years of experience &nbsp; · &nbsp; Open to Angular and Java full-stack roles
 </p>
 <p align="center">
   <a href="https://www.cdacengineer.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
@@ -15,7 +15,7 @@
 
 ## Hi, I’m Arjun 👋
 
-I build **Angular interfaces and Java services** for healthcare teams. My work ranges from clinical forms that adapt as staff enter data to mobile apps that save a visit even when the network drops.
+I’m a full-stack developer specializing in **Angular, Java, Spring Boot and microservices**. I build software for healthcare teams. My work ranges from clinical forms that adapt as staff enter data to mobile apps that save a visit even when the network drops.
 
 Outside work, I build Spring Boot microservices, share what I learn on [CDAC Engineer](https://www.cdacengineer.in/upskill), and maintain an Angular library for swipe gestures.
 
@@ -140,6 +140,12 @@ I built my portfolio as an Angular 22 PWA. Its [résumé builder](https://www.cd
 
 ### Let’s connect
 
-I’m interested in Angular and Java roles, especially teams working on healthcare software, offline apps or event-driven services.
+I’m looking for full-stack roles where I can build Angular applications and Java microservices with Spring Boot.
 
-[Email me](mailto:khadearjun@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arjun-khade-ba825017b/) · [YouTube](https://www.youtube.com/@cdacengineer) · [Instagram](https://www.instagram.com/me_arjun_khade/) · [Portfolio](https://www.cdacengineer.in/)
+<p align="center">
+  <a href="mailto:khadearjun@gmail.com" title="Email me"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="44" height="44" alt="Email me"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/arjun-khade-ba825017b/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="44" height="44" alt="LinkedIn"></a> &nbsp;
+  <a href="https://www.youtube.com/@cdacengineer" title="YouTube"><img src="./assets/youtube.svg" width="44" height="44" alt="YouTube"></a> &nbsp;
+  <a href="https://www.instagram.com/me_arjun_khade/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="44" height="44" alt="Instagram"></a> &nbsp;
+  <a href="https://www.cdacengineer.in/" title="Portfolio"><img src="./assets/portfolio.svg" width="44" height="44" alt="Portfolio"></a>
+</p>
